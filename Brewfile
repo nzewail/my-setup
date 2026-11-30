@@ -20,6 +20,7 @@ brew "railway"
 brew "ripgrep"
 # Utility for customizing which browser to start
 cask "finicky"
+cask "font-0xproto-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
 # Web browser
