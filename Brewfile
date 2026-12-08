@@ -2,6 +2,8 @@ tap "adoptopenjdk/openjdk"
 tap "coursier/formulas"
 tap "grafana/pyroscope", "https://github.com/grafana/homebrew-pyroscope.git"
 tap "peak/tap"
+# Resource monitor. C++ version and continuation of bashtop and bpytop
+brew "btop"
 # Load/unload environment variables based on $PWD
 brew "direnv"
 # Modern, maintained replacement for ls
@@ -20,6 +22,7 @@ brew "railway"
 brew "ripgrep"
 # Utility for customizing which browser to start
 cask "finicky"
+# 0xProto patched with Nerd Fonts developer icons
 cask "font-0xproto-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
