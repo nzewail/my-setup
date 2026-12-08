@@ -13,3 +13,7 @@ if ! command -v brew >/dev/null 2>&1; then
 fi
 
 brew bundle --file="$REPO_DIR/Brewfile"
+
+GHOSTTY_CONFIG_DIR="$HOME/Library/Application Support/com.mitchellh.ghostty"
+mkdir -p "$GHOSTTY_CONFIG_DIR"
+ln -sfn "$REPO_DIR/ghostty/config" "$GHOSTTY_CONFIG_DIR/config"

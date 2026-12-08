@@ -2,7 +2,7 @@
 set -euo pipefail
 
 export PATH="/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin"
-export HOME="${HOME:-/Users/nabeelz}"
+export HOME="${HOME:-/Users/$(id -un)}"
 export GIT_SSH_COMMAND="ssh -o BatchMode=yes"
 
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
